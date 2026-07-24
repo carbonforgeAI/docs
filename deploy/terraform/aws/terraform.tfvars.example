@@ -1,0 +1,23 @@
+# Minimal client sample - edit and rename to terraform.tfvars
+
+aws_region    = "us-east-2"
+instance_name = "cf-demo"
+instance_type = "p5.4xlarge"
+# P5 capacity varies by AZ; set explicitly (e.g. us-east-2a or us-east-2c)
+availability_zone = "us-east-2a"
+
+# Required: EC2 key pair that already exists in this region
+key_name = "my-keypair"
+
+# Prefer locking to your IP, e.g. "203.0.113.10/32"
+allowed_cidr = "0.0.0.0/0"
+
+root_volume_size_gb = 150
+
+# Optional: first-boot pull+run of the CarbonForge container from GCP Artifact Registry.
+# Uncomment and fill in values from the CarbonForge website (image URI, license path, pull token).
+# deploy_container_on_startup = true
+# install_docker              = true
+# container_image             = "us-central1-docker.pkg.dev/PROJECT/REPO/cf-bundle:TAG"
+# license_file                = "/path/to/license.key"
+# gcp_access_token            = ""

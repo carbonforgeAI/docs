@@ -1,0 +1,133 @@
+CARBONFORGE PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 CarbonForge. All Rights Reserved.
+
+NOTICE: This software and accompanying documentation (the "Software") are
+the confidential and proprietary information of CarbonForge ("Company").
+This is NOT open source software. Unauthorized use, copying, modification,
+distribution, or disclosure is strictly prohibited and may result in civil
+and criminal penalties.
+
+1. DEFINITIONS
+
+   "Software" means the source code, object code, documentation,
+   configuration files, data files, and any related materials made
+   available under this License.
+
+   "Authorized User" means an employee, contractor, or agent of CarbonForge
+   who has been granted access to the Software in writing by an authorized
+   representative of the Company, solely in connection with their work for
+   or on behalf of the Company.
+
+   "Confidential Information" means the Software and all related non-public
+   information, including but not limited to source code, algorithms,
+   architecture, designs, specifications, trade secrets, and know-how.
+
+2. GRANT OF LICENSE
+
+   Subject to the terms of this License and continued authorization,
+   CarbonForge grants each Authorized User a limited, non-exclusive,
+   non-transferable, non-sublicensable, revocable license to access, use,
+   and modify the Software solely for the internal business purposes of
+   CarbonForge.
+
+   No rights are granted to any other person or entity. Possession of a
+   copy of the Software does not grant any license or right to use it.
+
+3. RESTRICTIONS
+
+   Authorized Users shall not, and shall not permit any third party to:
+
+   (a) copy, distribute, publish, transmit, disclose, host, or otherwise
+       make the Software available to any person or entity outside
+       CarbonForge;
+   (b) use the Software for any purpose other than CarbonForge's internal
+       business operations;
+   (c) sublicense, sell, rent, lease, lend, or otherwise transfer the
+       Software or any rights therein;
+   (d) remove, alter, or obscure any copyright, trademark, confidentiality,
+       or other proprietary notices contained in or on the Software;
+   (e) use the Software to develop, train, or improve any product or
+       service that competes with CarbonForge;
+   (f) reverse engineer, decompile, or disassemble the Software, except to
+       the extent expressly permitted by applicable law notwithstanding
+       this limitation;
+   (g) publish or disclose benchmarks, performance data, security
+       assessments, or other evaluations of the Software without the prior
+       written consent of CarbonForge;
+   (h) use the Software to train or fine-tune any machine learning or
+       artificial intelligence model.
+
+4. OWNERSHIP
+
+   The Software is licensed, not sold. CarbonForge and its licensors retain
+   all right, title, and interest in and to the Software, including all
+   intellectual property rights therein. No rights are granted by
+   implication, estoppel, or otherwise except as expressly set forth in
+   this License.
+
+5. CONFIDENTIALITY
+
+   The Software is Confidential Information of CarbonForge. Each Authorized
+   User shall: (a) maintain the Confidential Information in strict
+   confidence; (b) use no less than reasonable care to protect it, and at
+   least the same degree of care used to protect their own confidential
+   information; and (c) not disclose it to any third party without the
+   prior written consent of CarbonForge. The obligations of confidentiality
+   survive termination of this License indefinitely until the information
+   becomes publicly known through no fault of the Authorized User.
+
+6. CONTRIBUTIONS AND WORK PRODUCT
+
+   Any contributions, modifications, enhancements, or derivative works of
+   the Software created by an Authorized User shall be the sole and
+   exclusive property of CarbonForge. Each Authorized User hereby assigns
+   to CarbonForge all right, title, and interest in and to such
+   contributions, including all intellectual property rights, and agrees
+   to execute any documents reasonably necessary to perfect such
+   assignment.
+
+7. TERMINATION
+
+   This License is effective until terminated. CarbonForge may terminate
+   this License or any Authorized User's access at any time, with or
+   without cause, by notice. The License terminates automatically upon any
+   breach of its terms or upon the cessation of the Authorized User's
+   employment or engagement with CarbonForge. Upon termination, the
+   Authorized User shall immediately cease all use of the Software and
+   destroy or return all copies in their possession or control. Sections
+   3, 4, 5, 6, 8, 9, and 10 survive termination.
+
+8. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY
+   OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+   AND NON-INFRINGEMENT. CARBONFORGE DOES NOT WARRANT THAT THE SOFTWARE
+   WILL BE ERROR-FREE, SECURE, OR OPERATE WITHOUT INTERRUPTION.
+
+9. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL
+   CARBONFORGE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+   CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE,
+   DATA, OR BUSINESS, ARISING OUT OF OR IN CONNECTION WITH THIS LICENSE OR
+   THE SOFTWARE, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), OR
+   OTHERWISE, EVEN IF CARBONFORGE HAS BEEN ADVISED OF THE POSSIBILITY OF
+   SUCH DAMAGES.
+
+10. GENERAL
+
+    This License constitutes the entire agreement between the parties
+    regarding the Software and supersedes all prior agreements or
+    understandings. This License shall be governed by and construed in
+    accordance with the laws of the Province of Quebec and the federal
+    laws of Canada applicable therein, without regard to its conflict of
+    laws principles. The parties consent to the exclusive jurisdiction of
+    the courts of the Province of Quebec, sitting in the judicial district
+    of Montréal, for any dispute arising out of this License. If any
+    provision of this License is held unenforceable, the remaining
+    provisions shall remain in full force and effect. Failure to enforce
+    any right or provision shall not constitute a waiver.
+
+    For licensing inquiries, contact: legal@carbonforge.com
